@@ -1,2 +1,7 @@
-# db_lab
--- Revision: added a note for the Experiment 12 commit history test
+
+# Database Lab: Experiment 12
+
+- Lab_12.sql: MySQL stored procedures and cursor exercises
+- README.md: description of the repository
+
+Revision: added a note at the end of Lab_12.sql.
